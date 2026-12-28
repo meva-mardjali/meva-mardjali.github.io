@@ -38,7 +38,7 @@ const PROJETS = [
     categorie: "audiovisuel",
     image: "assets/projets/cap-sur-le-diplome.jpg",
     video: "assets/projets/cap-sur-le-diplome.mp4",
-    description: "SAE 303, version créative d'une visualisation de données sur la réussite en BUT MMI. Une montgolfière en forme de chapeau de diplômé emmène 100 étudiants, et certains tombent en route : 76 % passent la première année, 59 % arrivent au bout.",
+    description: "SAE 303 en binôme : visualiser des données sur le BUT MMI, à partir d'un dossier fourni par nos professeurs dont nous avons retenu les chiffres clés. J'ai réalisé ce motion design sur Illustrator et After Effects. La montgolfière en chapeau de diplômé représente la progression vers le diplôme, et les étudiants qui tombent de la nacelle sont ceux qui abandonnent. Sur 100 étudiants, 76 % passent la première année et 59 % arrivent au bout.",
   },
   {
     titre: "Affiche animée — La Princesse et la Grenouille",
@@ -76,7 +76,7 @@ const PROJETS = [
     image: "assets/projets/sae303-svg.jpg",
     lien: "projets/sae303-svg/index.html",
     texteLien: "Voir la visualisation",
-    description: "SAE 303, version hybride programmation / création : les données de réussite en BUT MMI dessinées en SVG et JavaScript. 1 chapeau = 1 étudiant, empilés sur les marches du BUT1 au diplôme. Au survol, ceux qui décrochent deviennent gris.",
+    description: "SAE 303 en binôme, version hybride : les mêmes données traduites en SVG et JavaScript, codés à la main. J'ai réalisé une partie des SVG : un chapeau de diplômé dessiné une seule fois, puis répété par le code selon les effectifs (1 chapeau = 1 étudiant) et empilé sur les marches, du BUT1 au diplôme. Au survol, les chapeaux de ceux qui décrochent deviennent gris.",
   },
   {
     titre: "Portfolio web en HTML / CSS",
