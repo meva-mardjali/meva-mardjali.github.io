@@ -9,21 +9,21 @@
    ========================================================= */
 const PROJETS = [
   {
-    titre: "Post réseaux sociaux — Willgold Paris",
+    titre: "Post réseaux sociaux : Willgold Paris",
     categorie: "communication",
     image: "assets/projets/willgold-post.jpg",
     position: "50% 62%",
     description: "Visuel réalisé pendant mon stage et publié sur les réseaux de la bijouterie pour mettre en avant son site internet, dans l'univers noir et or de la marque.",
   },
   {
-    titre: "Affiche — 30 ans du BUT MMI",
+    titre: "Affiche : 30 ans du BUT MMI",
     categorie: "graphisme",
     image: "assets/projets/affiche-30-ans-mmi.jpg",
     position: "50% 42%",
     description: "Photomontage pour les 30 ans du BUT MMI, avec trois contraintes : un ancrage nancéien, l'IUT et la filière. La statue de Stanislas devient un étudiant MMI dont la tête déborde de créativité. Projet pédagogique, certaines images proviennent de sources externes.",
   },
   {
-    titre: "Wireframes — Campagne RSE Danone",
+    titre: "Wireframes : Campagne RSE Danone",
     categorie: "communication",
     image: "assets/projets/danone-wireframe-ordi.png",
     position: "50% 0%",
@@ -34,14 +34,14 @@ const PROJETS = [
     description: "Comment rendre les engagements environnementaux de Danone clairs, interactifs et éducatifs ? Avec un membre de mon équipe, j'ai conçu les wireframes ordinateur et mobile : chiffres clés, calculateur carbone, quiz à badge, fiches produits et témoignages d'éleveurs.",
   },
   {
-    titre: "Motion design — Cap sur le diplôme",
+    titre: "Motion design : Cap sur le diplôme",
     categorie: "audiovisuel",
     image: "assets/projets/cap-sur-le-diplome.jpg",
     video: "assets/projets/cap-sur-le-diplome.mp4",
     description: "SAE 303 en binôme : visualiser des données sur le BUT MMI, à partir d'un dossier fourni par nos professeurs dont nous avons retenu les chiffres clés. J'ai réalisé ce motion design sur Illustrator et After Effects. La montgolfière en chapeau de diplômé représente la progression vers le diplôme, et les étudiants qui tombent de la nacelle sont ceux qui abandonnent. Sur 100 étudiants, 76 % passent la première année et 59 % arrivent au bout.",
   },
   {
-    titre: "Affiche animée — La Princesse et la Grenouille",
+    titre: "Affiche animée : La Princesse et la Grenouille",
     categorie: "audiovisuel",
     image: "assets/projets/princesse-grenouille.jpg",
     video: "assets/projets/princesse-grenouille.mp4",
@@ -49,21 +49,21 @@ const PROJETS = [
     description: "Affiche de cinéma minimaliste et animée, construite avec les espaces négatifs et la loi de la figure et du fond. Première lecture : le bayou et ses marécages. Deuxième lecture : Tiana, dessinée par l'eau sombre. Une luciole, clin d'œil à Ray, renforce l'ambiance du bayou.",
   },
   {
-    titre: "Infographie — Reefs in Danger",
+    titre: "Infographie : Reefs in Danger",
     categorie: "graphisme",
     image: "assets/projets/reefs-in-danger.jpg",
     position: "50% 0%",
     description: "Infographie en anglais (1re année) sur la préservation des récifs coralliens. Une démarcation sépare un récif pollué, avec ses causes, d'un récif en bonne santé.",
   },
   {
-    titre: "Logo — Nail Lab",
+    titre: "Logo : Nail Lab",
     categorie: "graphisme",
     image: "assets/projets/nail-lab-carte.png",
     galerie: ["assets/projets/nail-lab-logo.png"],
     description: "Projet personnel : le logo de Nail Lab, mon compte de prothésiste ongulaire ouvert fin novembre 2026. Les lettres N et L aux formes arrondies s'associent à une fleur d'hibiscus, déclinée sur trois fonds roses.",
   },
   {
-    titre: "Jeu vidéo — Petite Pieuvre",
+    titre: "Jeu vidéo : Petite Pieuvre",
     categorie: "web",
     image: "assets/projets/petite-pieuvre.jpg",
     lien: "https://gd.games/games/50458680-0d65-4ec5-9f09-ea26ad5af8b8",
@@ -71,24 +71,12 @@ const PROJETS = [
     description: "Jeu de plateforme créé sur GDevelop à partir d'un tutoriel de cours, que j'ai revisité à ma manière : univers sous-marin, personnage de petite pieuvre qui nage et lance des jets d'encre.",
   },
   {
-    titre: "Data visualisation SVG — L'escalier du BUT",
+    titre: "Data visualisation SVG : L'escalier du BUT",
     categorie: "web",
     image: "assets/projets/sae303-svg.jpg",
     lien: "projets/sae303-svg/index.html",
     texteLien: "Voir la visualisation",
     description: "SAE 303 en binôme, version hybride : les mêmes données traduites en SVG et JavaScript, codés à la main. J'ai réalisé une partie des SVG : un chapeau de diplômé dessiné une seule fois, puis répété par le code selon les effectifs (1 chapeau = 1 étudiant) et empilé sur les marches, du BUT1 au diplôme. Au survol, les chapeaux de ceux qui décrochent deviennent gris.",
-  },
-  {
-    titre: "Portfolio web en HTML / CSS",
-    categorie: "web",
-    image: "",
-    description: "Portfolio web conçu et codé à la main en HTML et CSS.",
-  },
-  {
-    titre: "Site éditorial WordPress",
-    categorie: "web",
-    image: "",
-    description: "Site éditorial créé sous WordPress : structure, intégration et mise en forme des contenus.",
   },
 ];
 
