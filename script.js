@@ -34,6 +34,13 @@ const PROJETS = [
     description: "Comment rendre les engagements environnementaux de Danone clairs, interactifs et éducatifs ? Avec un membre de mon équipe, j'ai conçu les wireframes ordinateur et mobile : chiffres clés, calculateur carbone, quiz à badge, fiches produits et témoignages d'éleveurs.",
   },
   {
+    titre: "Motion design — Cap sur le diplôme",
+    categorie: "audiovisuel",
+    image: "assets/projets/cap-sur-le-diplome.jpg",
+    video: "assets/projets/cap-sur-le-diplome.mp4",
+    description: "SAE 303, version créative d'une visualisation de données sur la réussite en BUT MMI. Une montgolfière en forme de chapeau de diplômé emmène 100 étudiants, et certains tombent en route : 76 % passent la première année, 59 % arrivent au bout.",
+  },
+  {
     titre: "Affiche animée — La Princesse et la Grenouille",
     categorie: "audiovisuel",
     image: "assets/projets/princesse-grenouille.jpg",
@@ -62,6 +69,14 @@ const PROJETS = [
     lien: "https://gd.games/games/50458680-0d65-4ec5-9f09-ea26ad5af8b8",
     texteLien: "Jouer au jeu",
     description: "Jeu de plateforme créé sur GDevelop à partir d'un tutoriel de cours, que j'ai revisité à ma manière : univers sous-marin, personnage de petite pieuvre qui nage et lance des jets d'encre.",
+  },
+  {
+    titre: "Data visualisation SVG — L'escalier du BUT",
+    categorie: "web",
+    image: "assets/projets/sae303-svg.jpg",
+    lien: "projets/sae303-svg/index.html",
+    texteLien: "Voir la visualisation",
+    description: "SAE 303, version hybride programmation / création : les données de réussite en BUT MMI dessinées en SVG et JavaScript. 1 chapeau = 1 étudiant, empilés sur les marches du BUT1 au diplôme. Au survol, ceux qui décrochent deviennent gris.",
   },
   {
     titre: "Portfolio web en HTML / CSS",

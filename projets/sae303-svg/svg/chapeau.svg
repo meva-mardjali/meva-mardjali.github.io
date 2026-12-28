@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="200" height="200">
+  <path d="M10 17 L10 27 Q20 32 30 27 L30 17 L20 22 Z" fill="#222222"/>
+  <polygon points="20,6 38,14 20,22 2,14" fill="#222222"/>
+  <polyline points="20,14 33,17 33,27" fill="none" stroke="#d9cc8e" stroke-width="1.5"/>
+  <circle cx="33" cy="28" r="2" fill="#d9cc8e"/>
+</svg>

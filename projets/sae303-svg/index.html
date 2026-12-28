@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>SAE 303 - Version hybride SVG</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Le chapeau est dessiné une seule fois ici (même dessin que svg/chapeau.svg) -->
+    <svg width="0" height="0" style="position: absolute">
+        <symbol id="chapeau" viewBox="0 0 40 40">
+            <path d="M10 17 L10 27 Q20 32 30 27 L30 17 L20 22 Z" fill="#222222"/>
+            <polygon points="20,6 38,14 20,22 2,14" fill="#222222"/>
+            <polyline points="20,14 33,17 33,27" fill="none" stroke="#d9cc8e" stroke-width="1.5"/>
+            <circle cx="33" cy="28" r="2" fill="#d9cc8e"/>
+        </symbol>
+    </svg>
+
+    <header>
+        <div class="titre">
+            <img class="logo" src="img/logo_mmi.png" alt="Logo MMI">
+            <div>
+                <h1>SAE 303</h1>
+                <p>Visualisation de données</p>
+            </div>
+        </div>
+        <p>Passe la souris sur un escalier : les chapeaux des étudiants qui décrochent deviennent gris.</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>1. L'escalier du BUT en MMI</h2>
+            <p>1 chapeau = 1 étudiant. Sur chaque marche, les étudiants présents à cette étape.</p>
+            <h3>Cohorte 2021</h3>
+            <svg id="cohorte2021"></svg>
+            <h3>Cohorte 2022</h3>
+            <svg id="cohorte2022"></svg>
+            <h3>Cohorte 2023</h3>
+            <svg id="cohorte2023"></svg>
+        </section>
+
+        <section>
+            <h2>2. Deux escaliers presque à la même hauteur</h2>
+            <p>1 chapeau = 10 %. La hauteur de la marche correspond au pourcentage.</p>
+            <div class="duo">
+                <div>
+                    <h3>MMI : bac techno et bac général</h3>
+                    <p>Diplômés en 3 ans, cohortes 2021 à 2023.</p>
+                    <svg id="abbt"></svg>
+                </div>
+                <div>
+                    <h3>MMI : national et IUT</h3>
+                    <p>Réussite en 3 ans, néo-bacheliers 2021.</p>
+                    <svg id="national"></svg>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>3. MMI tout en haut des spécialités</h2>
+            <p>Diplômés en 3 ans, moyenne des cohortes 2021 à 2023. 1 chapeau = 10 %.</p>
+            <svg id="specialites"></svg>
+        </section>
+    </main>
+
+    <footer>
+        <p>Sources : MESRE-SIES, PV APOGEE, IUT Nancy-Charlemagne.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
