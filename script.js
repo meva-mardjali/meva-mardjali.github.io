@@ -67,7 +67,7 @@ const PROJETS = [
     categorie: "graphisme",
     image: "assets/projets/reefs-in-danger.jpg",
     position: "50% 0%",
-    description: "Infographie en anglais (1re année) sur la préservation des récifs coralliens. D'un côté, on voit le récif en bonne santé, plein de couleurs et de vie. De l'autre, le récif malade, décoloré, entouré des différentes causes qui l'abîment.",
+    description: "Infographie en anglais (1re année) sur la préservation des récifs coralliens. D'un côté, on voit le récif en bonne santé, plein de couleurs et de vie. De l'autre, le récif malade, décoloré, entouré des causes qui l'abîment : la pollution, la surpêche et le tourisme.",
   },
   {
     titre: "Logo : Nail Lab",
