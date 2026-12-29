@@ -163,10 +163,13 @@ function initLightbox() {
     document.body.style.overflow = "";
   };
 
-  document.getElementById("works").addEventListener("click", (e) => {
-    const carte = e.target.closest(".work");
+  document.addEventListener("click", (e) => {
+    const carte = e.target.closest(".work, .t-link");
     if (!carte) return;
-    const p = PROJETS[carte.dataset.index];
+    const p = carte.dataset.projet
+      ? PROJETS.find((x) => x.titre === carte.dataset.projet)
+      : PROJETS[carte.dataset.index];
+    if (!p) return;
     media.classList.toggle("is-gallery", !!p.galerie);
     media.classList.toggle("is-videos", !!p.videos);
     media.innerHTML = p.videos

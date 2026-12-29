@@ -403,3 +403,10 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .lb-media.is-videos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; align-items: start; }
 .lb-media.is-videos video { width: 100%; max-height: 80vh; object-fit: contain; background: #000; }
 @media (max-width: 640px) { .lb-media.is-videos { grid-template-columns: 1fr; } }
+
+.t-link {
+  margin-top: 10px; font-size: 13px; font-weight: 700; color: var(--lavande);
+  padding: 7px 14px; border-radius: 99px; border: 1px solid rgba(123,44,255,.5);
+  transition: background .25s, color .25s;
+}
+.t-link:hover { background: var(--violet); color: #fff; }
