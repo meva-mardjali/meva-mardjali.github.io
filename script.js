@@ -34,7 +34,7 @@ const PROJETS = [
       "assets/projets/nail-lab-video-2.mp4",
       "assets/projets/nail-lab-video-3.mp4",
     ],
-    description: "Projet personnel : je gère Nail Lab, mon compte de prothésiste ongulaire ouvert fin novembre 2026. Je tourne, monte et publie moi-même des vidéos courtes au format vertical, dont la série « Crash Test » où je reproduis un design à partir d'une photo d'inspiration, dans l'univers rose de la marque.",
+    description: "Projet personnel : je gère Nail Lab, mon compte de prothésiste ongulaire ouvert fin novembre 2026. Je tourne, monte et publie moi-même des vidéos courtes au format vertical, dont la série « Crash Test » où je reproduis un design à partir d'une photo d'inspiration.",
   },
   {
     titre: "Wireframes : Campagne RSE Danone",
