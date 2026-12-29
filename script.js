@@ -45,7 +45,7 @@ const PROJETS = [
       "assets/projets/danone-wireframe-ordi.png",
       "assets/projets/danone-wireframe-mobile.png",
     ],
-    description: "Comment rendre les engagements environnementaux de Danone clairs, interactifs et éducatifs ? Avec un membre de mon équipe, j'ai conçu les wireframes ordinateur et mobile : chiffres clés, calculateur carbone, quiz à badge, fiches produits et témoignages d'éleveurs.",
+    description: "En gestion de projet, nous devions améliorer une campagne RSE de Danone, avec cette problématique : « Comment Danone peut-elle améliorer la communication sur ses engagements environnementaux à travers une campagne numérique interactive et éducative ? ». Pour y répondre, j'ai conçu avec un membre de mon équipe les wireframes ordinateur et mobile : chiffres clés, calculateur carbone, quiz à badge, fiches produits et témoignages d'éleveurs.",
   },
   {
     titre: "Motion design : Cap sur le diplôme",
@@ -60,14 +60,14 @@ const PROJETS = [
     image: "assets/projets/princesse-grenouille.jpg",
     video: "assets/projets/princesse-grenouille.mp4",
     position: "50% 20%",
-    description: "Affiche de cinéma minimaliste et animée, construite avec les espaces négatifs et la loi de la figure et du fond. Première lecture : le bayou et ses marécages. Deuxième lecture : Tiana, dessinée par l'eau sombre. Une luciole, clin d'œil à Ray, renforce l'ambiance du bayou.",
+    description: "Affiche de cinéma minimaliste et animée. Au premier regard, on voit le bayou vu du dessus, avec ses marécages et ses nénuphars. En regardant mieux, les formes de l'eau sombre dessinent Tiana en train d'embrasser la grenouille. Une luciole, clin d'œil à Ray, vient renforcer l'ambiance du bayou.",
   },
   {
     titre: "Infographie : Reefs in Danger",
     categorie: "graphisme",
     image: "assets/projets/reefs-in-danger.jpg",
     position: "50% 0%",
-    description: "Infographie en anglais (1re année) sur la préservation des récifs coralliens. Une démarcation sépare un récif pollué, avec ses causes, d'un récif en bonne santé.",
+    description: "Infographie en anglais (1re année) sur la préservation des récifs coralliens. D'un côté, on voit le récif en bonne santé, plein de couleurs et de vie. De l'autre, le récif malade, décoloré, entouré des différentes causes qui l'abîment.",
   },
   {
     titre: "Logo : Nail Lab",
@@ -90,7 +90,7 @@ const PROJETS = [
     image: "assets/projets/sae303-svg.jpg",
     lien: "projets/sae303-svg/index.html",
     texteLien: "Voir la visualisation",
-    description: "SAE 303 en binôme, version hybride : les mêmes données traduites en SVG et JavaScript, codés à la main. J'ai réalisé une partie des SVG : un chapeau de diplômé dessiné une seule fois, puis répété par le code selon les effectifs (1 chapeau = 1 étudiant) et empilé sur les marches, du BUT1 au diplôme. Au survol, les chapeaux de ceux qui décrochent deviennent gris.",
+    description: "SAE 303 en binôme, version hybride. Nous avons d'abord traduit les données sur le BUT MMI en SVG et JavaScript, codés à la main, puis réalisé à partir des mêmes données la version créative : le motion design « Cap sur le diplôme ». J'ai réalisé une partie des SVG : un chapeau de diplômé dessiné une seule fois, puis répété par le code selon les effectifs (1 chapeau = 1 étudiant) et empilé sur les marches, du BUT1 au diplôme. Au survol, les chapeaux de ceux qui décrochent deviennent gris.",
   },
 ];
 
