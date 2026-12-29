@@ -185,6 +185,7 @@ function initLightbox() {
     const lien = document.getElementById("lb-link");
     lien.hidden = !p.lien;
     if (p.lien) { lien.href = p.lien; lien.textContent = (p.texteLien || "Voir le projet") + " ↗"; }
+    media.scrollTop = 0;
     lb.classList.add("is-open");
     lb.setAttribute("aria-hidden", "false");
     document.body.style.overflow = "hidden";
