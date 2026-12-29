@@ -23,6 +23,20 @@ const PROJETS = [
     description: "Photomontage pour les 30 ans du BUT MMI, avec trois contraintes : un ancrage nancéien, l'IUT et la filière. La statue de Stanislas devient un étudiant MMI dont la tête déborde de créativité. Projet pédagogique, certaines images proviennent de sources externes.",
   },
   {
+    titre: "Gestion de compte : Nail Lab",
+    categorie: "communication",
+    image: "assets/projets/nail-lab-videos.jpg",
+    position: "50% 0%",
+    lien: "https://www.instagram.com/nail_labmm/",
+    texteLien: "Voir le compte Instagram",
+    videos: [
+      "assets/projets/nail-lab-video-1.mp4",
+      "assets/projets/nail-lab-video-2.mp4",
+      "assets/projets/nail-lab-video-3.mp4",
+    ],
+    description: "Projet personnel : je gère Nail Lab, mon compte de prothésiste ongulaire ouvert fin novembre 2026. Je tourne, monte et publie moi-même des vidéos courtes au format vertical, dont la série « Crash Test » où je reproduis un design à partir d'une photo d'inspiration, dans l'univers rose de la marque.",
+  },
+  {
     titre: "Wireframes : Campagne RSE Danone",
     categorie: "communication",
     image: "assets/projets/danone-wireframe-ordi.png",
@@ -100,7 +114,7 @@ function carte(p, i) {
   return `
     <button class="work reveal" data-index="${i}">
       <div class="work-media">
-        ${p.video ? `<span class="work-badge">▶ Animée</span>` : ""}
+        ${p.video ? `<span class="work-badge">▶ Animée</span>` : p.videos ? `<span class="work-badge">▶ ${p.videos.length} vidéos</span>` : ""}
         ${p.image ? `<img src="${p.image}" alt="${p.titre}" loading="lazy" style="object-position:${p.position || "center"}">` : placeholder("Visuel à venir")}
       </div>
       <div class="work-body">
@@ -154,10 +168,13 @@ function initLightbox() {
     if (!carte) return;
     const p = PROJETS[carte.dataset.index];
     media.classList.toggle("is-gallery", !!p.galerie);
-    media.innerHTML = p.galerie
+    media.classList.toggle("is-videos", !!p.videos);
+    media.innerHTML = p.videos
+      ? p.videos.map((src) => `<video src="${src}" autoplay muted loop playsinline controls></video>`).join("")
+      : p.galerie
       ? p.galerie.map((src) => `<img src="${src}" alt="${p.titre}">`).join("")
       : p.video
-      ? `<video src="${p.video}" autoplay muted loop playsinline poster="${p.image || ""}"></video>`
+      ? `<video src="${p.video}" autoplay muted loop playsinline controls poster="${p.image || ""}"></video>`
       : p.image ? `<img src="${p.image}" alt="${p.titre}">` : placeholder("Visuel à venir");
     document.getElementById("lb-cat").textContent = NOMS_CATEGORIES[p.categorie] || p.categorie;
     document.getElementById("lb-title").textContent = p.titre;

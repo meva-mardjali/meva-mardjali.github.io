@@ -395,7 +395,11 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 }
 
 .work-badge {
-  position: absolute; top: 10px; left: 10px; z-index: 1;
+  position: absolute; bottom: 10px; left: 10px; z-index: 1;
   font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase;
   padding: 6px 10px; border-radius: 99px; background: var(--violet); color: #fff;
 }
+
+.lb-media.is-videos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; align-items: start; }
+.lb-media.is-videos video { width: 100%; max-height: 80vh; object-fit: contain; background: #000; }
+@media (max-width: 640px) { .lb-media.is-videos { grid-template-columns: 1fr; } }
